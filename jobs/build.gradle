@@ -4,6 +4,7 @@ dependencies {
     compile libs.springBootWeb
     compile libs.logging
     compile libs.jcip
+    compile libs.asyncHttp
 
     compile project(":status")
 
