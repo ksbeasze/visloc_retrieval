@@ -1,17 +1,18 @@
 
 dependencies {
-    compile project(":health")
-    compile project(":status")
-    compile project(":jobs")
-    compile project(":metrics")
-    compile project(":togglz")
-    compile project(":servicediscovery-client")
+    compile project(":edison-core")
+    compile project(":edison-health")
+    compile project(":edison-status")
+    compile project(":edison-jobs")
+    compile project(":edison-metrics")
+    compile project(":edison-togglz")
+    compile project(":edison-servicediscovery-client")
 
     compile libs.bootstrap
 
     compile libs.springBootThymeleaf
 
-    testCompile project(":testsupport")
+    testCompile project(":edison-testsupport")
 }
 
 artifacts {
