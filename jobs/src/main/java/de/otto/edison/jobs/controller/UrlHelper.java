@@ -8,7 +8,7 @@ import java.net.URL;
  * @author Guido Steinacker
  * @since 21.08.15
  */
-public class UrlHelper {
+class UrlHelper {
 
     private UrlHelper() {}
 
