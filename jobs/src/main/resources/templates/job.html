@@ -42,6 +42,8 @@
                 <dd th:text="${job.started}">&nbsp;</dd>
                 <dt>Stopped</dt>
                 <dd th:text="${job.stopped}">&nbsp;</dd>
+                <dt>Definition</dt>
+                <dd><a th:href="'../jobdefinitions/' + ${job.jobType}">Open Definition</a></dd>
                 <dt>Last Updated</dt>
                 <dd th:text="${job.lastUpdated}">&nbsp;</dd>
                 <dt>Messages</dt>
