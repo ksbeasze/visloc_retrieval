@@ -1,33 +1,11 @@
 
-configurations {
-  provided
-}
-
 dependencies {
 
     compile libs.springBootWeb
     compile libs.logging
     compile libs.jcip
 
-    provided project(":mongo")
-
-    testCompile project(":mongo")
-    testCompile libs.fakeMongo
     testCompile project(":testsupport")
-}
-
-sourceSets.main.compileClasspath += [configurations.provided]
-
-idea {
-  module{
-    scopes.PROVIDED.plus += [configurations.provided]
-  }
-}
-
-eclipse {
-  classpath {
-    plusConfigurations += [configurations.provided]
-  }
 }
 
 artifacts {
